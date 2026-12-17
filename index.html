@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krushna Arvind Patil | Computer Engineering Student Portfolio</title>
+<meta name="description" content="Portfolio of Krushna Arvind Patil, a second-year Computer Engineering student skilled in C, C++, Python and Java, building web projects and learning full stack development.">
+<meta name="keywords" content="Krushna Arvind Patil, portfolio, computer engineering, C, C++, Python, Java, web developer">
+<meta name="author" content="Krushna Arvind Patil">
+<meta property="og:title" content="Krushna Arvind Patil | Portfolio">
+<meta property="og:description" content="Computer Engineering student. C, C++, Python, Java and web development.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Krushna Arvind Patil","jobTitle":"Computer Engineering Student","knowsAbout":["C","C++","Python","Java","Web Development"]}
+</script>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a href="#home" class="logo">KAP<span>.dev</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+  <nav id="links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+    <button id="themeBtn" class="theme" aria-label="Switch light or dark theme">Theme</button>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <p class="hello">Hi, I'm</p>
+  <h1>Krushna Arvind Patil</h1>
+  <p class="role">I am a <span id="typed"></span><i class="caret"></i></p>
+  <p class="lead">Second-year Computer Engineering student who enjoys turning logic into working programs, from C and C++ to Python, Java and the web.</p>
+  <div class="cta">
+    <a class="btn primary" href="#projects">See my projects</a>
+    <a class="btn" href="#contact">Contact me</a>
+    <a class="btn" href="resume.pdf" download>Download resume</a>
+  </div>
+  <p class="hint">Move your mouse: the code symbols follow it.</p>
+</section>
+
+<section id="about">
+  <h2>About me</h2>
+  <div class="about-grid">
+    <p>I'm a Computer Engineering student who likes understanding how things work under the hood. I started with C and C++ to learn problem solving and memory, then moved to Python and Java for object-oriented design and quick automation. Right now I'm learning full stack web development and building projects to practise.</p>
+    <ul class="facts">
+      <li><b>Studying</b> B.E. Computer Engineering, 2nd year</li>
+      <li><b>Focus</b> Programming fundamentals, DSA, web development</li>
+      <li><b>Location</b> Maharashtra, India</li>
+      <li><b>Goal</b> Become a full stack developer</li>
+    </ul>
+  </div>
+  <div class="counters">
+    <div><strong data-to="4">0</strong><span>Languages learned</span></div>
+    <div><strong data-to="3">0</strong><span>Projects built</span></div>
+    <div><strong data-to="2">0</strong><span>Years of study</span></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-tab="lang" role="tab">Programming</button>
+    <button class="tab" data-tab="web" role="tab">Web &amp; Tools</button>
+    <button class="tab" data-tab="cs" role="tab">Computer Science</button>
+  </div>
+  <div class="panel active" id="lang">
+    <div class="skill" data-level="80"><span>C</span><div class="bar"><i></i></div><em>80%</em></div>
+    <div class="skill" data-level="75"><span>C++</span><div class="bar"><i></i></div><em>75%</em></div>
+    <div class="skill" data-level="75"><span>Python</span><div class="bar"><i></i></div><em>75%</em></div>
+    <div class="skill" data-level="65"><span>Java</span><div class="bar"><i></i></div><em>65%</em></div>
+  </div>
+  <div class="panel" id="web">
+    <div class="skill" data-level="65"><span>HTML &amp; CSS</span><div class="bar"><i></i></div><em>65%</em></div>
+    <div class="skill" data-level="50"><span>JavaScript</span><div class="bar"><i></i></div><em>50%</em></div>
+    <div class="skill" data-level="55"><span>Git &amp; GitHub</span><div class="bar"><i></i></div><em>55%</em></div>
+    <div class="skill" data-level="45"><span>VS Code &amp; CLI</span><div class="bar"><i></i></div><em>45%</em></div>
+  </div>
+  <div class="panel" id="cs">
+    <div class="skill" data-level="65"><span>Data Structures</span><div class="bar"><i></i></div><em>65%</em></div>
+    <div class="skill" data-level="60"><span>Algorithms</span><div class="bar"><i></i></div><em>60%</em></div>
+    <div class="skill" data-level="60"><span>OOP</span><div class="bar"><i></i></div><em>60%</em></div>
+    <div class="skill" data-level="45"><span>SQL basics</span><div class="bar"><i></i></div><em>45%</em></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="tabs">
+    <button class="chip active" data-f="all">All</button>
+    <button class="chip" data-f="python">Python</button>
+    <button class="chip" data-f="java">Java</button>
+    <button class="chip" data-f="cpp">C / C++</button>
+    <button class="chip" data-f="web">Web</button>
+  </div>
+  <div class="cards">
+    <article class="card" data-cat="cpp">
+      <h3>Student Record Manager</h3>
+      <p>Console app in C++ to add, search, edit and delete student records using file handling.</p>
+      <div class="tags"><span>C++</span><span>File I/O</span></div>
+      <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">View code</a>
+    </article>
+    <article class="card" data-cat="python">
+      <h3>Expense Tracker</h3>
+      <p>Python script that logs daily expenses and prints a monthly summary by category.</p>
+      <div class="tags"><span>Python</span><span>CSV</span></div>
+      <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">View code</a>
+    </article>
+    <article class="card" data-cat="java">
+      <h3>Library Management</h3>
+      <p>Java OOP project with classes for books, members and issue/return tracking.</p>
+      <div class="tags"><span>Java</span><span>OOP</span></div>
+      <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">View code</a>
+    </article>
+    <article class="card" data-cat="web">
+      <h3>This Portfolio</h3>
+      <p>Responsive portfolio with an interactive canvas background, theme switch and contact form.</p>
+      <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      <a href="https://github.com/YOUR-USERNAME/FUTURE_FS_01" target="_blank" rel="noopener">View code</a>
+    </article>
+  </div>
+</section>
+
+<section id="resume">
+  <h2>Resume</h2>
+  <div class="timeline">
+    <details open>
+      <summary>B.E. Computer Engineering <em>2024 to present</em></summary>
+      <p>Currently in second year. Subjects include programming in C/C++, data structures, OOP with Java and Python.</p>
+    </details>
+    <details>
+      <summary>Intern, Full Stack Web Development <em>Future Interns</em></summary>
+      <p>Self-directed internship: building a portfolio website, a mini CRM and a local business website.</p>
+    </details>
+    <details>
+      <summary>Self learning <em>Ongoing</em></summary>
+      <p>Practising problem solving, Git/GitHub workflows and modern web development with HTML, CSS and JavaScript.</p>
+    </details>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact-grid">
+    <div>
+      <p>Have an opportunity, project idea or just want to say hello? Send a message and I'll reply by email.</p>
+      <p class="links">
+        <a href="mailto:your.email@example.com">your.email@example.com</a>
+        <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </div>
+    <form id="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Message<textarea name="message" rows="4" required></textarea></label>
+      <button class="btn primary" type="submit">Send message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>&copy; <span id="yr"></span> Krushna Arvind Patil. Built with HTML, CSS and JavaScript.</footer>
+<script src="script.js"></script>
+</body>
+</html>
